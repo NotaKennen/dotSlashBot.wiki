@@ -1,4 +1,5 @@
-## These are all the commands that you can use when running programs, also including a small explanation of them
+# Commands in the compiler
+### These are all the commands that you can use when running programs, also including a small explanation of them
 
 _Arguments with () are optional, arguments with [] are mandatory._
 
